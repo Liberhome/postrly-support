@@ -1,5 +1,5 @@
 ---
-title: Postrly — Support
+title: Postrly — A gentle posture reminder for your Mac
 permalink: /
 ---
 
@@ -9,23 +9,33 @@ A gentle posture reminder for your Mac.
 
 Postrly watches your head position while you work, using your Mac's built-in camera and Apple's Vision framework. When you slouch, tilt, or sit too close, Postrly sends a friendly reminder to sit up. Everything runs on your Mac — camera frames never leave the device.
 
-## Features
+## Why Postrly
 
-- Menu-bar resident, runs quietly in the background
-- On-device posture detection via Apple Vision (no frames uploaded, ever)
-- Configurable reminder frequency (immediate, 1 min, 5 min, 10 min, 30 min)
-- Optional launch at login
-- 3-day free trial, then a Monthly or Yearly subscription
+- **On-device, always.** Posture analysis runs locally through Apple's Vision framework. No frames are saved, uploaded, or shared — ever.
+- **Out of your way.** Postrly lives in the menu bar. Open the window when you want details; close it and it keeps watching silently.
+- **Three signals, gently tuned.** Head-down angle, sideways head tilt, and face-to-screen distance. A small nudge, not a lecture.
+- **Your pace.** Reminder cooldowns of immediate, 1 minute, 5 minutes, 10 minutes, or 30 minutes. Long-sitting reminders after an hour.
+- **No accounts, no analytics.** No login, no tracking, no third-party SDKs.
+
+## How it works
+
+1. Grant Postrly camera and notification permission on first launch.
+2. Click **Start Monitoring** in the menu bar.
+3. Keep working. When your posture drifts, a gentle banner suggests sitting up, looking up, or stretching.
+
+## Pricing
+
+- **3-day free trial** on first launch — full features, no commitment.
+- **Monthly subscription** $4.99/month, or **Yearly** $29.99/year.
+- Cancel anytime in System Settings → Apple ID → Subscriptions.
 
 ## Get Postrly
 
-Coming soon to the Mac App Store.
+**Coming soon to the Mac App Store.**
 
-## Support
+## Need help?
 
-Questions, feedback, or bug reports are welcome.
-
-Email: [liberhome@163.com](mailto:liberhome@163.com)
+See the [Support & FAQ page](/postrly-support/support.html) for answers to permissions, subscription, and troubleshooting questions. Or email [liberhome@163.com](mailto:liberhome@163.com).
 
 ## Policies
 
